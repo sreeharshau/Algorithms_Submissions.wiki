@@ -1,6 +1,6 @@
 # Performance Comparison
 
-![Performance Graph](DynamicConnectivity/PerformanceResults.png)
+![Performance Graph](https://github.com/sreeharshau/Algorithms_Submissions/blob/master/DynamicConnectivity/PerformanceResults.png)
 
 ## Insights
 
